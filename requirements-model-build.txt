@@ -1,0 +1,4 @@
+# Optional dependencies to regenerate the local heart GLB mesh.
+numpy>=1.24
+scikit-image>=0.22
+trimesh>=4.0
